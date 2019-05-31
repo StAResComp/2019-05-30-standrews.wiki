@@ -28,3 +28,35 @@
 - Very in depth good foundation
 - Great session with lots of clear examples. Looking forward to the next session.
 - Good & clear explanation of all the code
+
+# Git Lesson
+
+## Red Stickies
+- Hard to follow lesson + collab at same time
+- Slightly rushed pacing towards the end made it hard to catch up on commands
+  once behind.  Keep an eye out for the stickers!!!
+- Sometimes the lecture went too fast to follow for me.
+- The part about 'git add' 'git commit' 'git push' was a bit unclear in the
+  beginning and it took a while before he explained what those commands meant.
+- collaboration part is important, but it was slightly messy to find it
+  difficult keeping up.
+
+## Green Stickies
+- Very useful hands-on approach easy to follow
+- Great interactive workshop.  For a very new person, this was a wonderful crash
+  course experience!!
+- Covered lots of detail, interactive
+- Enjoyed the diagrams.
+- Excellent pace - the 'show' then 'do' style was far less stressful than
+  previous lessons.
+- Benefit of collaboration + git evident.  clear examples and demonstration.
+- Very enjoyable & informative lecture.  Thank you very much.
+- Very useful lesson on Git.  The speaker was very clear throughout & waited
+  long enough for people to catch up with the coding during the lesson
+-
+  * Great demo
+  * good pace of lesson
+-
+  * Very knowledgeable staff
+  * good pace
+  * reinforced material in many ways
